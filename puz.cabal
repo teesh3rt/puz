@@ -1,0 +1,27 @@
+cabal-version:      3.0
+name:               puz
+version:            0.1.0.0
+synopsis:           Solving different puzzles in Haskell
+license:            MIT
+license-file:       LICENSE
+author:             teesh3rt
+maintainer:         ilaylevy611@gmail.com
+build-type:         Simple
+extra-doc-files:    CHANGELOG.md
+
+common shared
+    ghc-options: -Wall
+    default-language: Haskell2010
+
+library
+    import:         shared
+    build-depends:  base
+    hs-source-dirs: src
+    exposed-modules:
+        Puz.Puzzles.Euler.One
+
+executable puz
+    import:           shared
+    main-is:          Main.hs
+    build-depends:    base, puz
+    hs-source-dirs:   app
