@@ -18,7 +18,10 @@ library
     build-depends:  base
     hs-source-dirs: src
     exposed-modules:
+        Puz.Tools.Inputs
+
         Puz.Puzzles.Euler.One
+        Puz.Puzzles.Aoc.Y2015.One
 
 executable puz
     import:           shared
